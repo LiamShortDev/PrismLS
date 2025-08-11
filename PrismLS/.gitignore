@@ -1,0 +1,68 @@
+# Visual Studio / Rider / JetBrains
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Rider
+.idea/
+
+# Resharper
+_ReSharper*/
+
+# DotCover
+*.dotCover
+
+# User-specific files
+*.rsuser
+*.resharper
+
+# Mono auto-generated files
+mono_crash.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Packages
+*.nupkg
+*.snupkg
+packages/
+
+# NuGet
+.nuget/
+
+# Rider cache
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Shader files can be committed, but if you generate them or temp versions, ignore
+# (Remove if you want to track all shader source!)
+*.spv
+
+# Backup files
+*.bak
+
+# Dotnet Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# VS Code
+.vscode/
+
+# User secrets
+secrets.json
